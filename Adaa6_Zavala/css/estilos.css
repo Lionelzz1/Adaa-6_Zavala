@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a4ffff;
+    margin: 0;
+}
+
+header {
+    background-color: #1990f1;
+    color: rgb(166, 242, 255);
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #4b5dff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+footer {
+    background-color: #35b4fd;
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #39c7ff;
+    color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+}
